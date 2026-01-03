@@ -1,0 +1,28 @@
+# Binary files
+bin/
+main
+api
+
+# Environment variables (SANGAT PENTING)
+.env
+*.env
+
+# Dependency directory
+vendor/
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
